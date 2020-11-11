@@ -1,6 +1,6 @@
 # Definitions
-* ### [Definition of Ready](https://github.com/ISIS2503/ISIS2503-201820-S3-GRUPOC/wiki/Definition-of-Ready)
-* ### [Definition of Done](https://github.com/ISIS2503/ISIS2503-201820-S3-GRUPOC/wiki/Definition-of-Done)
+* ### [Definition of Ready](https://github.com/ISIS2503/ISIS2503_documentacion_arquitectura/wiki/Definition-of-Ready)
+* ### [Definition of Done](https://github.com/ISIS2503/ISIS2503_documentacion_arquitectura/wiki/Definition-of-Done)
 
 # Sprints
 * ### [Sprint 1](https://github.com/ISIS2503/ISIS2503_documentacion_arquitectura/wiki/Sprint-1)
